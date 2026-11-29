@@ -2,7 +2,7 @@ import * as cheerio from "cheerio";
 import { extractText } from "unpdf";
 import {
   ALLOWED_URLS,
-  AcademicProfile,
+  type AcademicProfile,
   SOURCES_BY_ID,
   TIMEZONE_SP,
   getSpDateParts,

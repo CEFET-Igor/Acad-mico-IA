@@ -6,14 +6,14 @@ import {
 } from "./calendarEngine.ts";
 import {
   ALLOWED_URLS,
-  AcademicProfile,
+  type AcademicProfile,
   SOURCES_BY_ID,
   TIMEZONE_SP,
   getSpDateParts,
 } from "./config.ts";
 import { DocumentManager, redactPii } from "./documentManager.ts";
 import {
-  OfficialProcedureChunk,
+  type OfficialProcedureChunk,
   buildOfficialKnowledgeBase,
 } from "./knowledgeBase.ts";
 

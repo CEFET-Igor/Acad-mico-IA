@@ -10,7 +10,7 @@ import { calendarService } from "./src/server/calendarEngine.ts";
 import {
   APP_NAME,
   APP_VERSION,
-  AcademicProfile,
+  type AcademicProfile,
   DEFAULT_PROFILE,
   OFFICIAL_SOURCES,
   PROFILE_OPTIONS,
