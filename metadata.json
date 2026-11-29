@@ -1,0 +1,8 @@
+{
+  "name": "Acadêmico IA — Orientação Acadêmica CEFET-MG",
+  "description": "Assistente inteligente de orientação acadêmica do CEFET-MG com RAG híbrido, calendário determinístico em America/Sao_Paulo, leitura de PDFs e whitelist oficial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
